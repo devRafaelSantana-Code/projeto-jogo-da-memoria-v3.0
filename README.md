@@ -1,6 +1,9 @@
 # 🧠 Jogo da Memória — O Desafio das Três Stacks
 
 <p align="center">
+  <a href="https://projeto-jogo-da-memoria-v30.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Acessar%20Projeto-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Acessar projeto na Vercel">
+  </a>
   <img src="https://img.shields.io/badge/Vers%C3%A3o-3.0-2EA44F?style=for-the-badge" alt="Versão 3.0">
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19">
   <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 8">
@@ -16,6 +19,18 @@
   <a href="#-comparativo-técnico"><img src="https://img.shields.io/badge/Comparativo-263238?style=for-the-badge" alt="Comparativo"></a>
   <a href="#-estrutura-do-projeto"><img src="https://img.shields.io/badge/Estrutura-37474F?style=for-the-badge" alt="Estrutura"></a>
   <a href="#-como-executar"><img src="https://img.shields.io/badge/Execu%C3%A7%C3%A3o-263238?style=for-the-badge" alt="Execução"></a>
+</p>
+
+---
+
+## 🚀 Acessar a Aplicação
+
+A versão 3.0 está disponível para acesso online:
+
+<p align="center">
+  <a href="https://projeto-jogo-da-memoria-v30.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/▶%20Jogar%20Agora-Acessar%20na%20Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Jogar agora na Vercel">
+  </a>
 </p>
 
 ---
